@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Hraimi
+- prénom : Chloé
+- URL Netlify : https://scintillating-moonbeam-3b18c4.netlify.app
 
 # Travail
 
